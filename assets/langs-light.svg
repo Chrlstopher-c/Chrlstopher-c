@@ -4,21 +4,21 @@
   <rect x="0.5" y="0.5" width="439" height="197" rx="12" fill="url(#bg-light)" stroke="#d0d7de"/>
   <rect x="0.5" y="0.5" width="439" height="2.5" rx="1" fill="#9a6b1f"/>
   <text x="26" y="40" font-family="ui-monospace,'SF Mono',Consolas,monospace" font-size="12" letter-spacing="1.5" fill="#59636e">LANGUAGES · BY CODE VOLUME</text>
-     <rect x="26" y="52" width="160.6615707910611" height="9" rx="2" fill="#3178c6"/><rect x="188.6615707910611" y="52" width="51.98502488153936" height="9" rx="2" fill="#3572A5"/><rect x="242.64659567260048" y="52" width="50.76995799370763" height="9" rx="2" fill="#dea584"/><rect x="295.4165536663081" y="52" width="47.636628347816256" height="9" rx="2" fill="#F05138"/><rect x="345.0531820141244" y="52" width="15.877231585750579" height="9" rx="2" fill="#f1e05a"/><rect x="362.93041359987495" y="52" width="10.920380812814026" height="9" rx="2" fill="#e34c26"/><circle cx="32" cy="86" r="4.5" fill="#3178c6"/>
+     <rect x="26" y="52" width="160.983059876883" height="9" rx="2" fill="#3178c6"/><rect x="188.983059876883" y="52" width="51.49576686686026" height="9" rx="2" fill="#3572A5"/><rect x="242.47882674374327" y="52" width="51.30628437201428" height="9" rx="2" fill="#dea584"/><rect x="295.78511111575756" y="52" width="47.18677918512519" height="9" rx="2" fill="#F05138"/><rect x="344.97189030088276" y="52" width="15.715212973129841" height="9" rx="2" fill="#f1e05a"/><rect x="362.6871032740126" y="52" width="10.808525193225105" height="9" rx="2" fill="#e34c26"/><circle cx="32" cy="86" r="4.5" fill="#3178c6"/>
          <text x="46" y="90" font-family="ui-monospace,'SF Mono',Consolas,monospace" font-size="12" fill="#3b4149">TypeScript</text>
-         <text x="214" y="90" text-anchor="end" font-family="ui-monospace,'SF Mono',Consolas,monospace" font-size="11.5" fill="#1f2328">41.9%</text>
-         <text x="296" y="90" text-anchor="end" font-family="ui-monospace,'SF Mono',Consolas,monospace" font-size="11" fill="#59636e">~212k</text>
+         <text x="214" y="90" text-anchor="end" font-family="ui-monospace,'SF Mono',Consolas,monospace" font-size="11.5" fill="#1f2328">42.0%</text>
+         <text x="296" y="90" text-anchor="end" font-family="ui-monospace,'SF Mono',Consolas,monospace" font-size="11" fill="#59636e">~215k</text>
          <text x="414" y="90" text-anchor="end" font-family="ui-monospace,'SF Mono',Consolas,monospace" font-size="11" fill="#3178c6">ccremote</text><circle cx="32" cy="104" r="4.5" fill="#3572A5"/>
          <text x="46" y="108" font-family="ui-monospace,'SF Mono',Consolas,monospace" font-size="12" fill="#3b4149">Python</text>
-         <text x="214" y="108" text-anchor="end" font-family="ui-monospace,'SF Mono',Consolas,monospace" font-size="11.5" fill="#1f2328">13.9%</text>
+         <text x="214" y="108" text-anchor="end" font-family="ui-monospace,'SF Mono',Consolas,monospace" font-size="11.5" fill="#1f2328">13.8%</text>
          <text x="296" y="108" text-anchor="end" font-family="ui-monospace,'SF Mono',Consolas,monospace" font-size="11" fill="#59636e">~70k</text>
          <text x="414" y="108" text-anchor="end" font-family="ui-monospace,'SF Mono',Consolas,monospace" font-size="11" fill="#3572A5">enclave</text><circle cx="32" cy="122" r="4.5" fill="#dea584"/>
          <text x="46" y="126" font-family="ui-monospace,'SF Mono',Consolas,monospace" font-size="12" fill="#3b4149">Rust</text>
-         <text x="214" y="126" text-anchor="end" font-family="ui-monospace,'SF Mono',Consolas,monospace" font-size="11.5" fill="#1f2328">13.6%</text>
-         <text x="296" y="126" text-anchor="end" font-family="ui-monospace,'SF Mono',Consolas,monospace" font-size="11" fill="#59636e">~69k</text>
+         <text x="214" y="126" text-anchor="end" font-family="ui-monospace,'SF Mono',Consolas,monospace" font-size="11.5" fill="#1f2328">13.7%</text>
+         <text x="296" y="126" text-anchor="end" font-family="ui-monospace,'SF Mono',Consolas,monospace" font-size="11" fill="#59636e">~70k</text>
          <text x="414" y="126" text-anchor="end" font-family="ui-monospace,'SF Mono',Consolas,monospace" font-size="11" fill="#dea584">echo-browser</text><circle cx="32" cy="140" r="4.5" fill="#F05138"/>
          <text x="46" y="144" font-family="ui-monospace,'SF Mono',Consolas,monospace" font-size="12" fill="#3b4149">Swift</text>
-         <text x="214" y="144" text-anchor="end" font-family="ui-monospace,'SF Mono',Consolas,monospace" font-size="11.5" fill="#1f2328">12.8%</text>
+         <text x="214" y="144" text-anchor="end" font-family="ui-monospace,'SF Mono',Consolas,monospace" font-size="11.5" fill="#1f2328">12.7%</text>
          <text x="296" y="144" text-anchor="end" font-family="ui-monospace,'SF Mono',Consolas,monospace" font-size="11" fill="#59636e">~65k</text>
          <text x="414" y="144" text-anchor="end" font-family="ui-monospace,'SF Mono',Consolas,monospace" font-size="11" fill="#F05138">semaphore</text><circle cx="32" cy="158" r="4.5" fill="#f1e05a"/>
          <text x="46" y="162" font-family="ui-monospace,'SF Mono',Consolas,monospace" font-size="12" fill="#3b4149">JavaScript</text>
